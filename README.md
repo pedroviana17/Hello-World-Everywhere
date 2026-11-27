@@ -2,7 +2,6 @@
 
 A simple project created to explore different programming languages through the classic "Hello, World!" program.
 
-## Languages
 
 ## Languages
 
